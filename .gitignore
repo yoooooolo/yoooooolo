@@ -1,0 +1,6 @@
+# Conductor scratch
+specs/.drafts/
+
+# Editor
+.DS_Store
+*.swp
